@@ -26,7 +26,7 @@ export default function LandingPage() {
     >
       <div id="nav" data-section="nav">
         <NavbarLayoutFloatingOverlay
-          brandName="Atelier"
+          brandName="Design Hyts Architecture "
           navItems={[
             { name: "Work", id: "portfolio" },
             { name: "About", id: "about" },
@@ -148,7 +148,7 @@ export default function LandingPage() {
 
       <div id="footer" data-section="footer">
         <FooterLogoEmphasis
-          logoText="Atelier"
+          logoText="Design Hyts Architecture "
           columns={[
             {
               items: [
